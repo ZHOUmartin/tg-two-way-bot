@@ -191,12 +191,12 @@ https://api.telegram.org/bot你的BOT_TOKEN/setWebhook?url=你的WORKER_URL&secr
 
 | 变量名 | 类型 | 说明 | 重要程度 |
 | --- | --- | --- | --- |
-| `BOT_TOKEN` | 密钥 · 字符串 | Telegram 机器人的 token（@BotFather 创建机器人后得到） | 必填 |
-| `WEBHOOK_SECRET` | 密钥 · 字符串 | Webhook 密钥，自己随便设一个随机字符串；设置 webhook 时 `secret_token` 要填同一个 | 必填 |
-| `ADMIN_CHAT_ID` | 文本 · 整数 | 管理群的 chat_id（`-100` 开头）；机器人只处理这个群里的管理命令和话题回复 | 必填 |
-| `BOT_DATA` | KV 命名空间绑定 | Cloudflare KV 命名空间，用来存设置、屏蔽词、封禁名单等低频数据；绑定时的变量名必须叫 `BOT_DATA` | 必填 |
-| `CAS_API_KEY` | 密钥 · 字符串 | Combot CAS 反广告平台密钥，获取路径： [combot.org](https://combot.org) 用 Telegram 登录 → 右上角齿轮「设置」→「开发者」→ 复制「API 密钥」，填你自己的；不填则反广告只用 LOLS + 神膠 GKY | 可选 |
-| `BOT_DB` | D1 数据库绑定 | Cloudflare D1 数据库，用来存聊天高频数据（去重、消息对应关系、用户资料与状态、刷屏与验证临时状态）与反广告查询缓存、解封申请记录（表自动创建）；绑定时的变量名必须叫 `BOT_DB`；未绑定时机器人拒绝处理更新（KV 免费写入额度太小，不再退回 KV） | 必填 |
+| `BOT_TOKEN` | 密钥 | Telegram 机器人的 token（@BotFather 创建机器人后得到） | 必填 |
+| `WEBHOOK_SECRET` | 密钥 | Webhook 密钥，自己随便设一个随机字符串；设置 webhook 时 `secret_token` 要填同一个 | 必填 |
+| `ADMIN_CHAT_ID` | 文本 | 管理群的 chat_id（`-100` 开头）；机器人只处理这个群里的管理命令和话题回复 | 必填 |
+| `BOT_DATA` | 文本 | Cloudflare KV 命名空间，用来存设置、屏蔽词、封禁名单等低频数据；绑定时的变量名必须叫 `BOT_DATA` | 必填 |
+| `CAS_API_KEY` | 密钥 | Combot CAS 反广告平台密钥，获取路径： [combot.org](https://combot.org) 用 Telegram 登录 → 右上角齿轮「设置」→「开发者」→ 复制「API 密钥」，填你自己的；不填则反广告只用 LOLS + 神膠 GKY | 可选 |
+| `BOT_DB` | 文本 | Cloudflare D1 数据库，用来存聊天高频数据（去重、消息对应关系、用户资料与状态、刷屏与验证临时状态）与反广告查询缓存、解封申请记录（表自动创建）；绑定时的变量名必须叫 `BOT_DB`；未绑定时机器人拒绝处理更新（KV 免费写入额度太小，不再退回 KV） | 必填 |
 
 这个机器人没有服务器端，就这一组变量。
 

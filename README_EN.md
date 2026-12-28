@@ -192,12 +192,12 @@ Sending a nonexistent command in the admin group only gets the reply "没这个�
 
 | Name | Type | Description | Required |
 | --- | --- | --- | --- |
-| `BOT_TOKEN` | secret · string | The Telegram bot token (from @BotFather after creating the bot) | Yes |
-| `WEBHOOK_SECRET` | secret · string | Webhook secret; any random string you choose; the `secret_token` used when setting the webhook must be the same one | Yes |
-| `ADMIN_CHAT_ID` | text · integer | The admin group's chat_id (starts with `-100`); the bot only handles admin commands and topic replies in this group | Yes |
-| `BOT_DATA` | KV namespace binding | A Cloudflare KV namespace for low-frequency data such as settings, blocked words and the ban list; the binding variable name must be `BOT_DATA` | Yes |
-| `CAS_API_KEY` | secret · string | Combot CAS anti-spam key; get it at [combot.org](https://combot.org) (log in with Telegram → Settings gear → Developers → copy the API key); use your own. Without it, anti-spam uses only LOLS + GKY | No |
-| `BOT_DB` | D1 database binding | A Cloudflare D1 database for high-frequency chat data (dedup records, message mappings, user profiles and state, spam and verification temp state), the anti-spam query cache and unban appeals (tables auto-created); the binding variable name must be `BOT_DB`; without it the bot refuses to process updates (KV's free write quota is too small, so there is no KV fallback) | Yes |
+| `BOT_TOKEN` | secret | The Telegram bot token (from @BotFather after creating the bot) | Yes |
+| `WEBHOOK_SECRET` | secret | Webhook secret; any random string you choose; the `secret_token` used when setting the webhook must be the same one | Yes |
+| `ADMIN_CHAT_ID` | text | The admin group's chat_id (starts with `-100`); the bot only handles admin commands and topic replies in this group | Yes |
+| `BOT_DATA` | text | A Cloudflare KV namespace for low-frequency data such as settings, blocked words and the ban list; the binding variable name must be `BOT_DATA` | Yes |
+| `CAS_API_KEY` | secret | Combot CAS anti-spam key; get it at [combot.org](https://combot.org) (log in with Telegram → Settings gear → Developers → copy the API key); use your own. Without it, anti-spam uses only LOLS + GKY | No |
+| `BOT_DB` | text | A Cloudflare D1 database for high-frequency chat data (dedup records, message mappings, user profiles and state, spam and verification temp state), the anti-spam query cache and unban appeals (tables auto-created); the binding variable name must be `BOT_DB`; without it the bot refuses to process updates (KV's free write quota is too small, so there is no KV fallback) | Yes |
 
 There is no server — just this set of variables.
 
