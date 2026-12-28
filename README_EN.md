@@ -4,6 +4,8 @@
 
 Author: TG [@ziixiix](https://t.me/ziixiix)
 
+Skip the intro: [ Deployment guide (Fork / Manual / AI deploy)](#quick-start)
+
 A two-way contact bot running on Cloudflare Workers. Users message the bot in private chat, and their messages are automatically forwarded to your admin group, separated into one forum topic per user. When you reply inside a topic, the user receives the bot's reply, just like chatting with a real support agent. Great for customer support, submissions, or contacting a site owner — letting people reach you without exposing your personal account.
 
 No server needed; the Cloudflare free plan is enough.
