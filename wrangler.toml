@@ -9,20 +9,20 @@
 # CAS_API_KEY（可选）在 Cloudflare 后台 Worker 的
 # Settings → Variables 里以 Secret 形式添加，同步部署不会覆盖它们。
 
-name = "tgbot"
+name = "mushroom-support"
 main = "worker.js"
 compatibility_date = "2026-11-16"
 workers_dev = true
 
 [vars]
 # 管理群 chat_id（-100 开头），改成你自己的
-ADMIN_CHAT_ID = "-100xxxxxxxxxx"
+ADMIN_CHAT_ID = "-1005771067132"
 
 # KV 命名空间：先在 Cloudflare 后台 Workers & Pages → KV 创建，
 # 把命名空间 ID 填到 id 里（绑定名必须是 BOT_DATA）
 [[kv_namespaces]]
 binding = "BOT_DATA"
-id = "在这里填你的 KV 命名空间 ID"
+id = "63a46d776d624e628192036e03bef4a8"
 
 # D1 数据库（必填）：在后台 Workers & Pages → D1 创建后，
 # 把 database_name 和 database_id 改成你的（绑定名必须是 BOT_DB）。
@@ -30,5 +30,5 @@ id = "在这里填你的 KV 命名空间 ID"
 # 所以下面四行不能删，未绑定时机器人拒绝处理更新。
 [[d1_databases]]
 binding = "BOT_DB"
-database_name = "tgbot-antispam"
-database_id = "在这里填你的 D1 数据库 ID"
+database_name = "mushroom-support-db"
+database_id = "2c099a30-ff0f-45b7-8589-86d2cd225aff"
